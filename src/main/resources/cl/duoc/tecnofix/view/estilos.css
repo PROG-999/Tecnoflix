@@ -1,0 +1,166 @@
+
+.root {
+    -fx-font-family: "Segoe UI", Arial, sans-serif;
+    -fx-font-size: 13px;
+    -fx-background-color: #F4F6F8;
+    -fx-focus-color: #2EC4B6;
+    -fx-faint-focus-color: #2EC4B622;
+}
+
+.label {
+    -fx-text-fill: #1E2833;
+}
+
+.encabezado {
+    -fx-background-color: #1F3A5F;
+    -fx-padding: 14 20 14 20;
+}
+.encabezado .label {
+    -fx-text-fill: white;
+    -fx-font-size: 20px;
+    -fx-font-weight: bold;
+}
+
+.titulo-ventana {
+    -fx-font-weight: bold;
+    -fx-font-size: 18px;
+    -fx-text-fill: #1F3A5F;
+}
+
+.titulo-seccion {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1F3A5F;
+}
+
+.button {
+    -fx-background-color: #2D7DD2;
+    -fx-text-fill: white;
+    -fx-background-radius: 6;
+    -fx-padding: 7 16 7 16;
+    -fx-cursor: hand;
+}
+.button:hover {
+    -fx-background-color: #2468B0;
+}
+.button:disabled {
+    -fx-opacity: 0.5;
+}
+.boton-secundario {
+    -fx-background-color: #6C7A89;
+}
+.boton-secundario:hover {
+    -fx-background-color: #566370;
+}
+.boton-eliminar {
+    -fx-background-color: #D64545;
+}
+.boton-eliminar:hover {
+    -fx-background-color: #B93636;
+}
+
+.text-field, .combo-box-base {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #C9D2DC;
+    -fx-border-radius: 6;
+}
+.text-field:focused, .combo-box-base:focused {
+    -fx-border-color: #2EC4B6;
+}
+.check-box:selected .box {
+    -fx-background-color: #2D7DD2;
+}
+.check-box:selected .mark {
+    -fx-background-color: white;
+}
+
+.table-view {
+    -fx-background-color: white;
+    -fx-border-color: #C9D2DC;
+}
+.table-view .column-header-background {
+    -fx-background-color: #1F3A5F;
+}
+.table-view .column-header,
+.table-view .filler {
+    -fx-background-color: #1F3A5F;
+    -fx-border-color: #2C4B77;
+}
+.table-view .column-header .label {
+    -fx-text-fill: white;
+    -fx-font-weight: bold;
+}
+.table-row-cell:odd {
+    -fx-background-color: #F1F5F9;
+}
+
+/* I2: una fila con estilo propio por cada estado del equipo */
+.table-row-cell.fila-ingresado {
+    -fx-background-color: #E3EFFC;
+}
+.table-row-cell.fila-diagnostico {
+    -fx-background-color: #FFF1CC;
+}
+.table-row-cell.fila-reparado {
+    -fx-background-color: #D9F2E1;
+}
+.table-row-cell.fila-entregado {
+    -fx-background-color: #E1E4E8;
+}
+.table-row-cell.fila-entregado .table-cell {
+    -fx-text-fill: #6C7A89;
+}
+
+.table-row-cell:selected {
+    -fx-background-color: #2EC4B6;
+}
+.table-row-cell:selected .table-cell {
+    -fx-text-fill: #0B2B2F;
+}
+
+/* I4: indicadores permanentes */
+.indicadores {
+    -fx-background-color: white;
+    -fx-background-radius: 6;
+    -fx-border-color: #C9D2DC;
+    -fx-border-radius: 6;
+    -fx-padding: 8 14 8 14;
+}
+.indicador {
+    -fx-font-weight: bold;
+    -fx-font-size: 14px;
+    -fx-text-fill: #1F3A5F;
+}
+
+.mensaje {
+    -fx-padding: 8 10 8 10;
+    -fx-border-width: 1;
+    -fx-background-radius: 4;
+    -fx-border-radius: 4;
+}
+.mensaje-exito {
+    -fx-background-color: #E3F6F4;
+    -fx-border-color: #2EC4B6;
+}
+.mensaje-exito, .mensaje-exito .text {
+    -fx-text-fill: #0B5D55;
+}
+.mensaje-info {
+    -fx-background-color: #EAF2FB;
+    -fx-border-color: #9DC1EA;
+}
+.mensaje-info, .mensaje-info .text {
+    -fx-text-fill: #1F3A5F;
+}
+.mensaje-error {
+    -fx-background-color: #FBECEC;
+    -fx-border-color: #E0A3A3;
+}
+.mensaje-error, .mensaje-error .text {
+    -fx-text-fill: #8A1F1F;
+}
+
+.dialog-pane {
+    -fx-background-color: #F4F6F8;
+}
