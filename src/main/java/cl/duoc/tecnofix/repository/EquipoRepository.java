@@ -27,7 +27,7 @@ public class EquipoRepository {
         return equipoDAO.eliminar(id);
     }
 
-    //Valida las reglas de negocio de un equipo nuevo, sin guardarlo.
+
     public void validarRegistro(Equipo equipo) throws SQLException, ReglaNegocioException {
         if (equipoDAO.existeNumeroSerie(equipo.getNumeroSerie())) {
             throw new ReglaNegocioException("El número de serie " + equipo.getNumeroSerie()
