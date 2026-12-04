@@ -2,7 +2,7 @@ package cl.duoc.tecnofix.model;
 
 import java.time.Year;
 import java.util.List;
-
+//Clase base abstracta de equipos con polimorfismo y sobrecarga de costos.
 public abstract class Equipo {
 
     public static final int ANIO_MINIMO = 2010;
