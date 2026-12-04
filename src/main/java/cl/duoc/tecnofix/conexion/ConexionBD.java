@@ -8,7 +8,7 @@ import java.sql.SQLException;
  // Clase centralizada para la gestión de la conexión a MySQL: concentra los parámetros
   //de configuración y expone los métodos para obtener y cerrar la conexión.
 public class ConexionBD {
-
+// Clase centralizada de conexion JDBC a MySQL: gestiona parametros, apertura y cierre seguro de recursos
     private static final String URL = "jdbc:mysql://localhost:3306/tecnofix";
     private static final String USUARIO = "root";
     private static final String CLAVE = "";

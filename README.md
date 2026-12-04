@@ -25,3 +25,6 @@ Aplicación de escritorio en Java 21 y JavaFX para registrar y controlar los equ
 1. Ejecutar `scripts/tecnofix_mysql.sql` en MySQL (crea la base `tecnofix`, las tablas y los catálogos).
 2. Ajustar usuario y clave en `conexion/ConexionBD.java` si son distintos de los configurados (MySQL 8.0.16 o superior, por las restricciones `CHECK`).
 3. Ejecutar `mvn javafx:run`.
+
+
+

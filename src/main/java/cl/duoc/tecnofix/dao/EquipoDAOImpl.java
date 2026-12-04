@@ -18,7 +18,7 @@ import java.util.List;
 import java.util.Map;
 
 public class EquipoDAOImpl implements EquipoDAO {
-
+// Implementacion JDBC del contrato EquipoDAO usando PreparedStatement y verificacion de filas afectadas
     @Override
     public List<Equipo> obtenerTodos() throws SQLException {
         List<Equipo> equipos = new ArrayList<>();

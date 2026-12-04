@@ -37,7 +37,7 @@ import java.util.Locale;
 import java.util.Optional;
 
 public class MainController {
-
+// Controlador de la vista principal MVC: gestiona tabla observable, filtro por tipo y busqueda en tiempo real
     private final EquipoRepository repositorio;
     private final ClienteRepository clienteRepositorio;
 
