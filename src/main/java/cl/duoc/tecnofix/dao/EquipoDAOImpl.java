@@ -81,7 +81,11 @@ public class EquipoDAOImpl implements EquipoDAO {
                 }
 
                 equipo.setEstado(resultado.getInt("id_estado"));
-                cliente.agregarEquipo(equipo);
+                try {
+                    cliente.agregarEquipo(equipo);
+                }catch (IllegalArgumentException e){
+
+                }
                 equipos.add(equipo);
             }
         }
