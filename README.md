@@ -27,6 +27,4 @@ Aplicación de escritorio en Java 21 y JavaFX para registrar y controlar los equ
 3. Ejecutar `mvn javafx:run`.
 
 
-COMMIT 1# Documentación de polimorfismo en el modelo
-
 
