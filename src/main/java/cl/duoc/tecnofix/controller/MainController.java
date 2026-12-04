@@ -278,7 +278,9 @@ public class MainController {
         try {
             double descuento = Double.parseDouble(texto.replace(',', '.'));
             double costo = seleccionado.calcularCostoReparacion(descuento);
-            lblCotizacion.setText("Costo con " + texto + "% de descuento: " + formatearCosto(costo));
+            double ahorro = seleccionado.calcularCostoReparacion() - costo;
+            lblCotizacion.setText("Costo con " + texto + "% de descuento: " + formatearCosto(costo)
+                    + " (ahorro de " + formatearCosto(ahorro) + ")");
         } catch (NumberFormatException e) {
             lblCotizacion.setText("El descuento debe ser un número entre 0 y 100.");
         } catch (IllegalArgumentException e) {
